@@ -49,7 +49,6 @@ The project strictly adheres to the **Model-View-Controller (MVC)** design patte
 
 ## 📁 Repository Structure
 
-```text
 CA2-EmployeeHierarchy/
 ├── src/
 │   └── main/
@@ -58,4 +57,17 @@ CA2-EmployeeHierarchy/
 ├── CA 2 - Algorithms...ppt     # Poster presentation document
 ├── pom.xml                     # Maven project configuration
 └── README.md                   # Project documentation
-</code>
+
+
+## Future Improvements
+
+* Implement file persistence to save newly added records back to disk.
+* Implement a Graphical User Interface (GUI).
+* Optimise tree node insertion to constant time using an open-node tracking queue.
+
+---
+
+## 📚 References
+
+* Cormen, T. H., Leiserson, C. E., Rivest, R. L. and Stein, C. (2009) *Introduction to Algorithms*. 3rd edn. MIT Press.
+* Goodrich, M. T., Tamassia, R. and Goldwasser, M. H. (2014) *Data Structures and Algorithms in Java*. 6th edn. Wiley.
